@@ -1,0 +1,21 @@
+appId: com.lm.conversorofx
+productName: JADU Seu App Financeiro
+copyright: Copyright © 2026
+
+directories:
+  output: dist
+
+win:
+  target: nsis
+  icon: icon.ico
+  requestedExecutionLevel: asInvoker
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: JADU INSTALLER.${ext}
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  installerIcon: icon.ico
+  uninstallerIcon: icon.ico
+  shortcutName: JADU Seu App Financeiro
