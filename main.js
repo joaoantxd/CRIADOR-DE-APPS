@@ -1,9 +1,4 @@
 const { app, BrowserWindow } = require('electron');
-const path = require('path');
-
-if (process.platform === 'win32') {
-  app.setAppUserModelId('com.lm.conversorofx');
-}
 
 const CSS_INJECTION = `
   /* Oculta o cabeçalho/menu superior */
@@ -132,8 +127,6 @@ function createWindow() {
     width: 1280,
     height: 720,
     autoHideMenuBar: true,
-    title: 'JADU Seu App Financeiro',
-    icon: path.join(__dirname, 'icon.ico'),
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true
@@ -141,12 +134,7 @@ function createWindow() {
   });
 
   // Carrega a URL
-  mainWindow.loadURL('https://ai.studio/apps/drive/1cyVedMRIPYCKC2T_Ha1NZcBj0ZJRvst6?fullscreenApplet=true');
-  
-  // Força o título após carregar a página
-  mainWindow.on('page-title-updated', (event) => {
-    event.preventDefault();
-  });
+  mainWindow.loadURL('https://ai.studio/apps/drive/1SEqQm0OCXr8qmMahi9fV_D7K4-6eheJI?fullscreenApplet=true');
 }
 
 // Quando o Electron estiver pronto

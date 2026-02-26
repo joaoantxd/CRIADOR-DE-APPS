@@ -1,27 +1,22 @@
 {
   "name": "conversor-ofx",
-  "version": "2.1.0",
-  "description": "JADU Seu App Financeiro",
+  "version": "1.4.1",
+  "description": "Conversor OFX",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "build": "electron-builder --win --x64"
+    "build": "electron-builder"
   },
   "build": {
     "appId": "com.lm.conversorofx",
-    "productName": "JADU Seu App Financeiro",
+    "productName": "Conversor OFX",
     "win": {
       "target": "nsis",
       "icon": "icon.ico"
     },
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true,
-      "artifactName": "JADU INSTALLER.${ext}",
-      "createDesktopShortcut": true,
-      "createStartMenuShortcut": true,
-      "installerIcon": "icon.ico",
-      "uninstallerIcon": "icon.ico"
+      "allowToChangeInstallationDirectory": true
     }
   },
   "devDependencies": {
